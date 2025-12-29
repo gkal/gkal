@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm the creator of TagPulse
 
-<!--
-**gkal/gkal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  **[TagPulse](https://tagpulse.ai)** is AI-powered hardware monitoring for Windows that learns your system's normal behavior and alerts you before problems happen.
 
-Here are some ideas to get you started:
+  ## What TagPulse Does
+  - 🖥️ Real-time CPU, GPU, RAM, temperature monitoring
+  - 🧠 AI anomaly detection using neural networks
+  - ⚠️ Predictive alerts before hardware fails
+  - 💾 SMART disk health analysis
+  - 🏢 Fleet monitoring for IT teams
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ## Tech Stack
+  `C++` `React` `gRPC` `LibreHardwareMonitor` `Machine Learning`
+
+  ---
+
+  🔗 [tagpulse.ai](https://tagpulse.ai) | 💻 Free for personal use | 🪟 Windows 10/11
